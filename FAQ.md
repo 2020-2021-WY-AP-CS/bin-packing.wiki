@@ -6,3 +6,6 @@
 
   Answer: A list of the space used in each bin.
 
+* Question: Where are the videos?
+
+  Answer: [Bin Packing intro](https://www.youtube.com/watch?v=v-kGwwsfWB8) and the [walkthrough of this bin-packing code](https://www.youtube.com/watch?v=bv6SPh_SJ-U).
