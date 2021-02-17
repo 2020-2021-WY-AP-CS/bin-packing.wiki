@@ -14,3 +14,6 @@
 
   Answer: The intent is not to modify the `bins` variable in this function (see [PackingStrategy.java](https://github.com/2020-2021-WY-AP-CS/bin-packing/blob/main/PackingStrategy.java)). Make sure the modification code is all contained in `packAll`.
 
+* Question: Should we include the different ways to modify the bin in `packAll` and call on it in the `NextFit` and `BestFit` classes?
+
+  Answer: This question describes an "inverted" control flow, not what you want. The `packAll` method should call the `itemPlacer` from the `PackingStrategy` (e.g., `NextFit`), then use that information to modify the bins.
