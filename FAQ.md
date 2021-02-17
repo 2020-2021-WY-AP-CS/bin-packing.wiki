@@ -9,3 +9,8 @@
 * Question: Where are the videos?
 
   Answer: [Bin Packing intro](https://www.youtube.com/watch?v=v-kGwwsfWB8) and the [walkthrough of this bin-packing code](https://www.youtube.com/watch?v=bv6SPh_SJ-U).
+
+* Question: I am getting array index out of bounds errors for my `NextFit` method and can't figure out why.
+
+  Answer: The intent is not to modify the `bins` variable in this function (see [PackingStrategy.java](https://github.com/2020-2021-WY-AP-CS/bin-packing/blob/main/PackingStrategy.java)). Make sure the modification code is all contained in `packAll`.
+
